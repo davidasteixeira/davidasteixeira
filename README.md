@@ -1,10 +1,10 @@
-<h1 align="left">Olá👋 Bem Vindo!</h1>
+<h1 align="left">Hello👋 Welcome!</h1>
 
 ###
 
-<p align="left">Sou desenvolvedor full stack, moro no Rio de Janeiro e sou apaixonado por tecnologia. Minha jornada no mundo da programação é movida pela curiosidade e pela busca constante de aperfeiçoamento.
+<p align="left">I’m a full-stack developer living in Rio de Janeiro, and I’m passionate about technology. My journey in the world of programming is driven by curiosity and a constant quest for improvement.
 
-Atualmente estou envolvido com JavaScript/Typescript, que são minhas linguagens de escolha para a criação de aplicações modernas. Além disso, tenho uma grande afinidade com bancos de dados relacionais, e estou sempre explorando novas formas de otimizar e gerenciar dados de forma eficiente.</p>
+I currently work with JavaScript and TypeScript, which are my languages of choice for building modern applications. In addition, I have a strong affinity for relational databases, and I’m always exploring new ways to optimize and manage data efficiently.</p>
 
 ###
 
@@ -19,11 +19,10 @@ Atualmente estou envolvido com JavaScript/Typescript, que são minhas linguagens
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
   <img width="16" />
-  <img src="https://nestjs.com/logo-small-gradient.d792062c.svg" height="30" alt="nestjs logo"  />
+  <img src="https://nestjs.com/logo-small-gradient.0ed287ce.svg" height="30" alt="nestjs logo"  />
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
   <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
   <img width="16" />
@@ -34,6 +33,10 @@ Atualmente estou envolvido com JavaScript/Typescript, que são minhas linguagens
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="30" alt="oracle logo"  />
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
+   <img width="16" />
+  <img src="https://www.postgresql.org/media/img/about/press/elephant.png" height="30" alt="postgres logo"  />
+   <img width="16" />
+  <img src="https://icon.icepanel.io/Technology/svg/HashiCorp-Terraform.svg" height="30" alt="terraform logo"  />
 </div>
 
 ###
