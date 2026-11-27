@@ -19,7 +19,7 @@ I currently work with JavaScript and TypeScript, which are my languages of choic
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
   <img width="16" />
-  <img src="https://nestjs.com/logo-small-gradient.0ed287ce.svg" height="30" alt="nestjs logo"  />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN2QZMd3I03mAQa7D1Kr0SQFfK8odBVSl_TzUfkwZk49WYFanzjB9RONo&s=10" height="30" alt="nestjs logo"  />
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
   <img width="16" />
